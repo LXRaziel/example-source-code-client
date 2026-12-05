@@ -29,6 +29,7 @@ Example React client written in TypeScript that shows how a program sold on LXRa
 | `.github/workflows/` | Checks and release sync CI. |
 | `vite.config.ts` | Vite config with the LXRaziel plugin. |
 | `.env.example` | Environment variables the app reads. |
+| `wiki/logs/` | Changelog per release (`wiki/logs/{major}/{minor}/{patch}/CHANGELOG.md`). |
 | `README.md` | Human-facing overview. |
 
 ## Key Boundaries
