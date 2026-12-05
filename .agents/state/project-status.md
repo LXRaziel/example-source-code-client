@@ -9,7 +9,7 @@ updated: 2026-12-04
 # Project Status
 
 > [!abstract] Snapshot
-> Working React example: license and version checks in a Vite plugin, guarded dev and preview servers, source update. Release sync CI and the 1.0.0 release are in [[open-work]].
+> Working React example with checks and release sync CI. The 1.0.0 release is in [[open-work]].
 
 ## Implemented Capabilities
 
@@ -17,6 +17,7 @@ updated: 2026-12-04
 - Per IP rate limit on the dev and preview servers: complete
 - Version check shown on `/`: complete
 - Source update with `npm run update`: complete, see [[update-source-code]]
+- Checks and release sync workflows: complete, see [[release-sync]]
 
 ## Build and Test Health
 
@@ -28,9 +29,9 @@ updated: 2026-12-04
 
 ## Versions and Environment
 
-- Node 20.19 or later (`engines` in `package.json`).
+- Node 20.19 or later (`engines` in `package.json`); CI uses Node 22.
 - React 19, Vite 8, tsx 4, TypeScript 5.9 (`package.json`).
 
 ## Last Change
 
-- [[2026-12-05-build-example-client|Build the Example Client]]
+- [[2026-12-05-add-release-sync-ci|Add Release Sync CI]]
