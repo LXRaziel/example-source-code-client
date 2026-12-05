@@ -9,7 +9,7 @@ updated: 2026-12-04
 # Project Status
 
 > [!abstract] Snapshot
-> Working React example with checks and release sync CI. The 1.0.0 release is in [[open-work]].
+> Version 1.0.0: working React example with license and version checks, source update and release sync CI.
 
 ## Implemented Capabilities
 
@@ -29,9 +29,10 @@ updated: 2026-12-04
 
 ## Versions and Environment
 
+- Version 1.0.0 (`package.json`), changelog in `wiki/logs/1/0/0/CHANGELOG.md`.
 - Node 20.19 or later (`engines` in `package.json`); CI uses Node 22.
 - React 19, Vite 8, tsx 4, TypeScript 5.9 (`package.json`).
 
 ## Last Change
 
-- [[2026-12-05-add-release-sync-ci|Add Release Sync CI]]
+- [[2026-12-05-release-1-0-0|Release 1.0.0]]
