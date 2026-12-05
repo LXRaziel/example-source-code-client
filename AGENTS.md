@@ -15,14 +15,20 @@ Example React client written in TypeScript that shows how a program sold on LXRa
 
 ## Tech Stack
 
-- TypeScript, React and Vite (planned in [[open-work]]).
+- React 19 and TypeScript 5.9, built with Vite 8 (`package.json`).
+- Node 20.19 or later for the Vite plugin and `npm run update` (run with `tsx`).
+- Tests: `node:test` through `tsx --test`.
 
 ## Repository Map
 
 | Path | Purpose |
 |------|---------|
+| `src/` | The React app (browser code). |
+| `node/` | License and version checks, guards, Vite plugin, source update (Node code). |
+| `test/` | Test suites. |
+| `vite.config.ts` | Vite config with the LXRaziel plugin. |
+| `.env.example` | Environment variables the app reads. |
 | `README.md` | Human-facing overview. |
-| `LICENSE` | MIT license. |
 
 ## Key Boundaries
 
@@ -30,10 +36,14 @@ Example React client written in TypeScript that shows how a program sold on LXRa
 
 ## Documentation
 
-- None yet.
+- [Application Structure](.agents/app/app-structure.md): files, where checks run and invariants.
+- [LXRaziel Integration](.agents/app/lxraziel-integration.md): endpoints called and fields used.
 
 ## Skills
 
+- [Run the Client](.agents/skills/app/run-the-client.md): dev server, build and preview.
+- [Update Source Code](.agents/skills/app/update-source-code.md): `npm run update`.
+- [Run Tests](.agents/skills/app/run-tests.md): type check and tests.
 - [Maintain Agent Docs](.agents/skills/agent-docs/maintain-agent-docs.md): how to keep `AGENTS.md` and `.agents/` current after any change.
 
 ## State and History
