@@ -9,22 +9,28 @@ updated: 2026-12-04
 # Project Status
 
 > [!abstract] Snapshot
-> The repository holds only `README.md`, `LICENSE` and these agent docs. The example application is planned in [[open-work]].
+> Working React example: license and version checks in a Vite plugin, guarded dev and preview servers, source update. Release sync CI and the 1.0.0 release are in [[open-work]].
 
 ## Implemented Capabilities
 
-- None yet.
+- License check in Node with a ten minute cache, notice page and 403 gate: complete, see [[app-structure]]
+- Per IP rate limit on the dev and preview servers: complete
+- Version check shown on `/`: complete
+- Source update with `npm run update`: complete, see [[update-source-code]]
 
 ## Build and Test Health
 
 | Check | Command | Last Result | Verified |
 |-------|---------|-------------|----------|
-| None | none | not run | 2026-12-04 |
+| Types | `npm run typecheck` | pass | 2026-12-05 |
+| Tests | `npm test` | pass (6) | 2026-12-05 |
+| Build | `npm run build` | pass | 2026-12-05 |
 
 ## Versions and Environment
 
-- No runtime pinned yet.
+- Node 20.19 or later (`engines` in `package.json`).
+- React 19, Vite 8, tsx 4, TypeScript 5.9 (`package.json`).
 
 ## Last Change
 
-- [[2026-12-04-plan-example-app|Plan the example application]]
+- [[2026-12-05-build-example-client|Build the Example Client]]
