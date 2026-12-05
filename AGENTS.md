@@ -26,6 +26,7 @@ Example React client written in TypeScript that shows how a program sold on LXRa
 | `src/` | The React app (browser code). |
 | `node/` | License and version checks, guards, Vite plugin, source update (Node code). |
 | `test/` | Test suites. |
+| `.github/workflows/` | Checks and release sync CI. |
 | `vite.config.ts` | Vite config with the LXRaziel plugin. |
 | `.env.example` | Environment variables the app reads. |
 | `README.md` | Human-facing overview. |
@@ -38,12 +39,14 @@ Example React client written in TypeScript that shows how a program sold on LXRa
 
 - [Application Structure](.agents/app/app-structure.md): files, where checks run and invariants.
 - [LXRaziel Integration](.agents/app/lxraziel-integration.md): endpoints called and fields used.
+- [Release Sync Pipeline](.agents/ci/release-sync.md): workflows, secrets and the sync call.
 
 ## Skills
 
 - [Run the Client](.agents/skills/app/run-the-client.md): dev server, build and preview.
 - [Update Source Code](.agents/skills/app/update-source-code.md): `npm run update`.
 - [Run Tests](.agents/skills/app/run-tests.md): type check and tests.
+- [Set Up Release Sync](.agents/skills/ci/set-up-release-sync.md): secrets, variables and a first run.
 - [Maintain Agent Docs](.agents/skills/agent-docs/maintain-agent-docs.md): how to keep `AGENTS.md` and `.agents/` current after any change.
 
 ## State and History

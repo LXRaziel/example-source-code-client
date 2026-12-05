@@ -32,6 +32,9 @@ npm run build          # static files in dist/
 - **Rate limit:** the dev and preview servers limit each IP.
 - **Update:** `npm run update` sends the Git blob hash of every file to
   `POST /api/update/source_code` and writes only the files that changed.
+- **Release sync:** when a release is published, `.github/workflows/release-sync.yml`
+  calls `POST /api/sync` with the `SERVER_URL` and `ORG_TOKEN` repository secrets
+  (variables `ORG_SLUG` and `REPO_SLUG` default to the GitHub names).
 
 ## Test
 
